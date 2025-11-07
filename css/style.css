@@ -1,0 +1,997 @@
+header {
+    position: relative;
+    height: 132px;
+    background-color: #FFFAFE;
+}
+
+nav {
+    padding: fixed;
+    width: 100%;
+    height: 50px;
+    z-index: 5;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 40px;
+    margin: 0;
+    list-style-type: none;
+}
+
+.menu_xs {
+    display: none;
+}
+
+.menu .menu_link {
+    color: #000000;
+}
+
+header .menu_iyem_xs {
+    display: none;
+}
+
+.menu .menu_iyem {
+    margin-top: 15px;
+}
+
+.iphone img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 40px;
+}
+
+.promo_header h1 {
+    margin-top: revert;
+    font-weight: 600;
+    font-size: 4em;
+    line-height: 100%;
+    font-family: Play;
+}
+
+.promo_icons {
+    max-width: 100%;
+    height: 100%;
+
+}
+
+.promo_icons img {
+    max-width: 100%;
+    height: auto;
+    margin: revert;
+
+}
+
+.promo {
+    background: #DFE7FF;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.promo .calculator {
+    margin-top: 70px;
+    background-color: #FFFAFE;
+    width: 720px;
+    height: 396px;
+    padding: 20px;
+}
+
+.slidecontainer {
+    width: 100%;
+}
+
+.slidecontainer h2 {
+    font-family: Raleway;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.slidecontainer p {
+    font-family: Raleway;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #646464;
+
+}
+
+.slider {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 25px;
+    margin-bottom: 40px;
+    background: #DFE7FF;
+    outline: none;
+    opacity: 0.7;
+    -webkit-transition: .2s;
+    transition: opacity .2s;
+}
+
+.slider:hover {
+    opacity: 1;
+}
+
+.slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 25px;
+    height: 25px;
+    background: #062DAC;
+    cursor: pointer;
+}
+
+.slider::-moz-range-thumb {
+    width: 25px;
+    height: 25px;
+    background: #062DAC;
+    cursor: pointer;
+}
+
+.calculator_button {
+    width: 279px;
+    height: 61px;
+    border: 0;
+    padding-top: 20px;
+    padding-right: 39px;
+    padding-bottom: 20px;
+    padding-left: 40px;
+    gap: 10px;
+    background: #F2BD02;
+}
+
+.advantages_header h2 {
+    color: #3A403F;
+    font-family: Play;
+    font-weight: 700;
+    font-size: 4em;
+    line-height: 100%;
+
+}
+
+.advantages_header h3 {
+    color: #8B8B8B;
+    font-family: Play;
+    font-weight: 700;
+    font-size: 2em;
+    line-height: 100%;
+    margin-bottom: 50px;
+}
+
+.quality {
+    display: flex;
+}
+
+.advantages {
+    display: flex;
+    justify-content: space-between;
+}
+
+.cells {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #062DAC;
+    margin: 10px;
+    width: 400px;
+    height: 140px;
+    color: #FFFAFE;
+    font-size: 24px;
+}
+
+.rectangle {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background: #062DAC;
+    padding-top: 60px;
+}
+
+.registration {
+    display: flex;
+    justify-content: space-between;
+}
+
+.registration .stages {
+    position: relative;
+    width: 400px;
+    height: 465px;
+    margin: 10px;
+    background-color: #FFFAFE;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.stahes_icons {
+    width: 200px;
+    height: 200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.stahes_icons img {
+    max-width: 100%;
+    height: auto;
+}
+
+.registration_text {
+    margin: 30px;
+}
+
+.registration_text h2 {
+    color: #FFFAFE;
+    font-family: Play;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 4em;
+    line-height: 100%;
+    letter-spacing: 2%;
+}
+
+.registration_text h3 {
+    color: #DBDBDB;
+    font-family: Play;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 2em;
+    line-height: 100%;
+    letter-spacing: 2%;
+}
+
+.registration .stages b {
+    color: #051958;
+    font-weight: 700;
+    font-size: 4em;
+    line-height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 10px;
+
+}
+
+
+.registration .stages h4 {
+    color: #494949;
+    font-weight: 600;
+    font-size: 1.9em;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.dropbtn {
+    display: flex;
+    justify-content: space-between;
+    background-color: #F2BD02;
+    color: black;
+    padding: 20px;
+    font-size: 1.6em;
+    border: none;
+    margin: 20px;
+    width: 100%;
+    height: auto;
+    transition: 0.5s all;
+}
+
+
+
+.dropbtn_icons img {
+    width: 100%;
+    height: auto;
+}
+
+.dropbtn:hover {
+    background-color: #062DAC;
+    border: 2px solid white;
+    color: white;
+
+}
+
+.dropbtn:hover img {
+    filter: invert(1);
+    width: 100%;
+    height: auto;
+}
+
+.dropdown {
+    position: absolute;
+}
+
+.dropdown-content {
+    display: none;
+    position: relative;
+    background-color: #062DAC;
+    width: 100%;
+    max-height: 427px;
+    border: 2px solid white;
+    left: 20px;
+}
+
+.dropdown-content a {
+    color: white;
+    padding: 12px 16px;
+    font-size: 1.2em;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: transparent;
+
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+
+}
+
+.dropdown-content img {
+    margin: 25px;
+}
+
+.lower {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background: #DFE7FF;
+
+}
+
+.lower_text {
+    padding: 20px 0px 20px 0px;
+    margin-left: 30px;
+}
+
+.lower_text h4 {
+    font-family: Play;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 3em;
+    line-height: 100%;
+    letter-spacing: 2%;
+
+}
+
+.lower_text h5 {
+    font-family: Play;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 2em;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: #8B8B8B;
+}
+
+.koguvcavis-varazdel {
+    padding: 38px 0;
+    background: #DFE7FF;
+    color: #2f2f2f;
+    text-align: center;
+}
+
+.sestim-donials {
+
+    margin: auto;
+    overflow: hidden;
+    padding: 0 20px;
+}
+
+.sagestim-lonials {
+    display: flex;
+    justify-content: center;
+
+}
+
+.vemotau-vokusipol {
+    display: flex;
+    box-sizing: border-box;
+    padding: 15px;
+
+}
+
+.testimonial {
+    background: #DFE7FF;
+    padding: 28px;
+    border: 2px solid #3A403F;
+    width: 100%;
+    height: auto;
+
+
+}
+
+.testimonial img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.gecedanam {
+    font-size: 20px;
+    text-transform: uppercase;
+    margin: 20px 0;
+}
+
+.apogered-gselected {
+    color: #F2BD02;
+    margin-bottom: 20px;
+}
+
+.carousel {
+    display: flex;
+    justify-content: space-between;
+}
+
+.left_button {
+    border: 0;
+    background: #DFE7FF;
+}
+
+.reviews_button {
+    width: 279px;
+    height: 61px;
+    opacity: 1px;
+    padding-top: 20px;
+    padding-right: 39px;
+    padding-bottom: 20px;
+    padding-left: 40px;
+    gap: 10px;
+    background: #F2BD02;
+    border: 0;
+}
+
+.right_button {
+    border: 0;
+    background: #DFE7FF;
+}
+
+.stock {
+    margin: 30px;
+}
+
+.stock h4 {
+    font-family: Play;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 3em;
+    line-height: 100%;
+    letter-spacing: 2%;
+
+}
+
+.stock h5 {
+    font-family: Play;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 2em;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: #8B8B8B;
+}
+
+.promotion {
+    display: flex;
+    justify-content: space-between;
+}
+
+.promotion_one {
+    border: solid #3A403F;
+
+    width: 100%;
+    height: auto;
+}
+
+.promotion_one img {
+    width: 100%;
+    height: auto;
+}
+
+
+
+.finish {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background: #062DAC;
+}
+
+.footer_text {
+    color: #E4E4E4;
+    margin-top: 30px;
+}
+
+.hamburger {
+    display: none;
+}
+
+@media (max-width: 1200px) {
+    .promo_header h1 {
+        font-size: 1.3em;
+    }
+
+
+    .promo .calculator {
+        width: 100%;
+        margin-top: 50px;
+    }
+
+    .promo_icons img {
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .promo_header {
+        margin-top: 50px
+    }
+
+    .iphone {
+        margin-top: 30px;
+    }
+
+    .promo_header {
+        font-size: 45px;
+    }
+
+    .cells {
+        font-size: 20px;
+    }
+
+
+
+    .stahes_icons {
+        width: 100%;
+        height: auto;
+    }
+
+
+    .registration .stages b {
+        font-size: 50px;
+    }
+
+    .registration .stages h4 {
+        font-size: 2.2vw;
+        margin-top: 0px;
+    }
+
+    .promotion_one {
+        width: 100%;
+        height: auto;
+    }
+
+    .promotion_one img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .dropbtn_icons {
+        width: 35px;
+        height: auto;
+    }
+}
+
+@media (max-width: 992px) {
+    .promo_header h1 {
+        font-size: 1.2em;
+    }
+
+    .dropbtn_icons {
+        width: 35px;
+        height: auto;
+    }
+
+    .cells {
+        font-size: 18px;
+    }
+
+    .promotion_one img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .advantages_header h2 {
+        font-size: 3em;
+    }
+
+    .advantages_header h3 {
+        font-size: 1.8em;
+    }
+
+    .registration_text h2 {
+        font-size: 3em;
+    }
+
+    .registration_text h3 {
+        font-size: 1.8em;
+    }
+
+    .lower_text h4 {
+        font-size: 2.8em;
+    }
+
+    .lower_text h5 {
+        font-size: 1.8em;
+    }
+
+    .stock h4 {
+        font-size: 2.8em;
+    }
+
+    .stock h5 {
+        font-size: 1.8em;
+    }
+
+    .dropdown-content {
+        width: 100%;
+    }
+
+    .dropdown-content a {
+        font-size: 0.9em;
+    }
+
+    .registration .stages {
+        height: 322px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        position: relative;
+    }
+
+    header .menu_iyem_xs {
+        display: block;
+        padding: 40px 20px;
+    }
+
+    .promo_header h1 {
+        font-size: 6vw;
+    }
+
+    .iphone {
+        width: 317px;
+        height: 641px;
+    }
+
+    .iphone img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .menu {
+        position: absolute;
+        z-index: 10;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100vh;
+        padding: 20px 15px;
+        background-color: #fff;
+        transition: 0.6s all;
+    }
+
+    .menu .menu_iyem:nth-child(1) {
+        display: none;
+    }
+
+    .menu_active {
+        left: 0;
+    }
+
+    .menu_iyem {
+        padding-right: 0;
+        margin: 30px 0px;
+    }
+
+    .menu .menu_xs {
+        display: block;
+    }
+
+    header .hamburger {
+        display: block;
+        position: absolute;
+        right: 10px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 35px;
+    }
+
+    header .hamburger span {
+        display: block;
+        height: 2px;
+        width: 100%;
+        background-color: #062DAC;
+        margin-bottom: 2px;
+        transition: 0.7s all;
+    }
+
+    header .hamburger_active span {
+        margin-bottom: -2px;
+    }
+
+    .hamburger_active span:nth-child(1) {
+        transform: rotate(-45deg);
+    }
+
+    .hamburger_active span:nth-child(2) {
+        display: none;
+    }
+
+    .hamburger_active span:nth-child(3) {
+        transform: rotate(45deg);
+    }
+
+    .promo .calculator {
+        margin-top: 25px;
+        height: 300px;
+    }
+
+    .advantages_header h2 {
+        font-size: 34px;
+        margin-top: revert;
+    }
+
+    .advantages_header h3 {
+        font-size: 25px;
+    }
+
+    .registration .stages {
+        height: 245px;
+    }
+
+    .registration .stages h4 {
+        font-size: 2vw;
+    }
+
+    .registration_text h2 {
+        font-size: 35px;
+    }
+
+    .registration_text h3 {
+        font-size: 25px;
+    }
+
+    .promotion_one {
+        width: 100%;
+        height: auto;
+    }
+
+    .cells {
+        font-size: 13px;
+    }
+
+    .lower_text h4 {
+        font-size: 40px;
+    }
+
+    .lower_text h5 {
+        font-size: 23px;
+    }
+
+    .koguvcavis-varazdel {
+        padding: 0px 0;
+    }
+
+    .dropbtn {
+        font-size: 1.4em;
+    }
+
+    .dropbtn_icons {
+        width: 35px;
+        height: auto;
+    }
+
+    .stock h4 {
+        font-size: 40px;
+    }
+
+    .stock h5 {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 576px) {
+    .iphone img {
+        margin-top: 0px;
+    }
+
+    .promo {
+        padding-top: 0;
+    }
+
+    .promo_header h1 {
+        font-size: 0.6em;
+    }
+
+    .menu {
+        position: absolute;
+        z-index: 10;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100vh;
+        padding: 20px 15px;
+        background-color: #fff;
+        transition: 0.6s all;
+    }
+
+    .menu_xs {
+        display: block;
+        font-size: 20px;
+        margin-top: 15px;
+    }
+
+    .menu .menu_iyem:nth-child(1) {
+        display: none;
+    }
+
+    .menu_active {
+        left: 0;
+    }
+
+    .menu_iyem {
+        padding-right: 0;
+        margin: 30px 0px;
+
+    }
+
+    .menu_link {
+        font-size: 20px;
+    }
+
+    header {
+        height: 68px;
+
+    }
+
+    header .menu_iyem_xs {
+        display: block;
+        padding: 10px;
+    }
+
+    .promo_header img {
+        width: 100%;
+        height: auto;
+        opacity: 1;
+        margin-bottom: 20px;
+
+    }
+
+    .promotion {
+        display: none;
+    }
+
+    .promo .calculator {
+        width: 100%;
+    }
+
+    .stages:not(:first-child) {
+        display: none;
+    }
+
+    .registration .stages h4 {
+        font-weight: 700;
+        font-size: 21px;
+        color: white;
+    }
+
+    .registration .stages img {
+        width: 100%;
+        height: auto;
+        filter: grayscale(1) brightness(2.5);
+    }
+
+    .registration .stages b {
+        display: none;
+    }
+
+    .registration {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .registration .stages {
+        width: 300px;
+        height: auto;
+        background-color: #062DAC;
+    }
+
+    .lower {
+        display: none;
+    }
+
+    .advantages_header {
+        display: none;
+    }
+
+    .rectangle {
+        background: #DFE7FF;
+    }
+
+    .registration_text h2 {
+        font-size: 6vw;
+        color: #111A18;
+    }
+
+    .registration_text h3 {
+        display: none;
+    }
+
+    .dropbtn {
+        font-size: 4vw;
+    }
+
+    .dropdown .dropbtn:nth-child(3) {
+        margin-bottom: 50px;
+    }
+
+    .dropbtn_icons {
+        width: 30px;
+        height: auto;
+    }
+
+    .dropdown-content img {
+        width: 30px;
+        height: auto;
+    }
+
+    .dropdown-content a {
+        font-size: 2.3vw;
+    }
+
+    .iphone {
+        margin-top: 0px;
+        margin-left: 0px;
+        padding-left: 0;
+    }
+}
+
+@media (max-width: 360px) {
+    .promo {
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    .promo_header h1 {
+        font-size: 0.6em;
+        margin-top: 37px;
+    }
+
+    .registration .stages {
+        height: auto;
+        width: 200px;
+    }
+
+    .registration .stages h4 {
+        font-size: 16px;
+    }
+
+    .registration_text h2 {
+        font-size: 1.3em;
+    }
+
+    .dropbtn {
+        font-size: 11px;
+    }
+
+    .dropbtn_icons {
+        width: 20px;
+        height: auto;
+    }
+
+    .dropdown-content a {
+        font-size: 0.5em;
+    }
+}
